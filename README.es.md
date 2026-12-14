@@ -29,6 +29,7 @@ Trabajo donde las preguntas de negocio se cruzan con la ingeniería de datos: id
 
 - **Analista de Estrategia de Datos – Cobranzas en Divemotor (Perú):** desarrollé los dos primeros dashboards de cartera del área (posventa y vehículos comerciales), incluyendo el modelo de datos, las medidas DAX y los procesos de carga, y reemplacé el seguimiento manual en Excel de morosidad, antigüedad de deuda y recuperación por reportes automatizados.
 - **Ingeniería de datos:** pipelines ETL en Python y SQL que integran SAP, CRM y otras fuentes corporativas, organizados en **arquitectura Medallion (Bronze → Silver → Gold)** sobre Parquet, con controles de calidad de datos.
+- **MLOps en AWS:** pipelines de ML end-to-end con PySpark/Glue, SageMaker Pipelines y Model Registry, despliegue con Docker/Kubernetes, infraestructura en Terraform y CI/CD con pruebas automatizadas.
 - **IA y automatización:** pipelines de limpieza, deduplicación y normalización de datos para Salesforce CRM en la Universidad de Navarra; experiencia práctica con Azure OpenAI y agentes de IA para casos de uso de negocio.
 - **Enfoque de ingeniería industrial:** optimización de procesos, Lean y mejora continua aplicados a flujos de datos.
 
@@ -40,6 +41,7 @@ Trabajo donde las preguntas de negocio se cruzan con la ingeniería de datos: id
 | **Business Intelligence** | Power BI, DAX, Power Query, Google Data Studio, modelado de datos, diseño de KPI |
 | **Ingeniería de datos** | ETL/ELT, arquitectura Medallion, Parquet, DuckDB, validación de datos, Power Automate |
 | **Machine Learning e IA** | scikit-learn (clasificación, regresión, Random Forest, gradient boosting, calibración de probabilidades), pronóstico de series temporales, NLP, Azure OpenAI |
+| **MLOps y nube (AWS)** | SageMaker (Pipelines, Model Registry, endpoints), Glue, S3, ECR, CloudWatch, PySpark, FastAPI, Docker, Kubernetes, Terraform, GitHub Actions, Bitbucket Pipelines |
 | **Nube y herramientas empresariales** | SAP, Salesforce CRM, Microsoft Azure, Microsoft Fabric, SharePoint, Git y GitHub |
 
 ## Impacto profesional
@@ -54,6 +56,17 @@ Trabajo donde las preguntas de negocio se cruzan con la ingeniería de datos: id
 | **~20 % menos** errores en el proceso de facturación SAP | Abbott Laboratorios · Supply Chain (proyecto con IBM) |
 
 ## Proyectos destacados
+
+### ⭐ MLOps end-to-end en AWS · Riesgo crediticio (Kaggle)
+
+<a href="https://github.com/Raul9915/mlops-riesgo-crediticio-aws"><img src="https://github.com/Raul9915/mlops-riesgo-crediticio-aws/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+
+Pipeline de ML estilo producción sobre el dataset real **Give Me Some Credit** (150 mil clientes, datos crudos y sucios) que predice la mora grave (90+ días) a 2 años: **ETL Medallion en PySpark** ejecutable en AWS Glue, orquestado con **SageMaker Pipelines**, servido como API en **Docker** sobre endpoints de SageMaker o **Kubernetes/EKS**, con infraestructura en **Terraform** y monitoreo de drift.
+`PySpark` `AWS Glue` `SageMaker Pipelines` `Model Registry` `FastAPI` `Docker` `Kubernetes` `Terraform` `CloudWatch` `GitHub Actions` `Bitbucket Pipelines` · **[Ver repositorio →](https://github.com/Raul9915/mlops-riesgo-crediticio-aws)**
+
+- 10 correcciones de calidad de datos (códigos de sistema 96/98, utilización de hasta 50 708, 20 % sin ingreso, `DebtRatio` guardado como monto) y un contrato de datos en la capa Silver que detiene el job si los datos no cumplen
+- Gradient boosting con ROC-AUC **0,865** frente a 0,852 del baseline logístico (ganador de Kaggle ≈ 0,869); el 10 % de clientes más riesgosos concentra el **54 %** de los futuros morosos
+- Quality gate antes del Model Registry, test de paridad entrenamiento–producción con 5 000 filas reales (Spark vs API) y alertas de drift (PSI) en CloudWatch
 
 ### ⭐ Accounts Receivable Analytics & ETL Pipeline
 
@@ -85,6 +98,7 @@ Analítica de riesgo crediticio sobre el dataset público de Home Credit (307 mi
 |---|---|---|---|
 | **[Accounts Receivable Analytics & ETL Pipeline](https://github.com/Raul9915/accounts-receivable-analytics-pipeline)** | ¿Cómo convertir los archivos crudos de cuentas por cobrar de SAP en una vista histórica y confiable de la cartera? | Python, DuckDB, Parquet, SQL Server, Power BI | ✅ Publicado |
 | **[Credit Risk & Delinquency Analytics](https://github.com/Raul9915/credit-risk-delinquency-analytics)** | ¿Qué clientes tienen mayor probabilidad de caer en una morosidad más profunda y dónde fijar el punto de corte de aprobación? | Python, DuckDB, SQL, scikit-learn, Data Studio | ✅ Publicado |
+| **[MLOps end-to-end en AWS · Riesgo crediticio](https://github.com/Raul9915/mlops-riesgo-crediticio-aws)** | ¿Cómo llevar un modelo de riesgo desde datos crudos hasta una API en producción monitoreada y reproducible? | PySpark, SageMaker, Docker, Kubernetes, Terraform | ✅ Publicado |
 | **Sales & Business Intelligence Dashboard** | ¿Dónde se gana o se pierde ingreso y margen? | Power BI, DAX, Power Query | Planificado |
 | **Customer Segmentation with Machine Learning** | ¿Qué grupos de clientes requieren estrategias comerciales distintas? | Python, K-Means, PCA | Planificado |
 | **Time Series Forecasting** | ¿Cuánto venderemos el próximo trimestre y con qué nivel de confianza? | Python, SARIMA, modelos base de ML | Planificado |
@@ -116,4 +130,4 @@ R. Mendoza Sotomayor (primer autor), J. A. Sabogal-Arias, J. C. Quiroz-Flores ·
 
 ## Conversemos
 
-¿Buscas un **Analista de Datos**, **Analista BI** o perfil de **analítica con IA**? Con gusto conversamos: escríbeme por [LinkedIn](https://www.linkedin.com/in/raul-mendoza-sotomayor) o a [raulmen_sot99@hotmail.com](mailto:raulmen_sot99@hotmail.com).
+¿Buscas un **Analista de Datos**, **Analista BI**, **Machine Learning Engineer** o perfil de **analítica con IA**? Con gusto conversamos: escríbeme por [LinkedIn](https://www.linkedin.com/in/raul-mendoza-sotomayor) o a [raulmen_sot99@hotmail.com](mailto:raulmen_sot99@hotmail.com).

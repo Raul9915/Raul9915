@@ -29,6 +29,7 @@ I work where business questions meet data engineering: I find the problem, build
 
 - **Data Strategy Analyst – Collections at Divemotor (Peru):** built the team's first two receivables portfolio dashboards (after-sales and commercial vehicles), including the data model, DAX measures and load processes, and replaced manual Excel tracking of delinquency, debt aging and recovery with automated reporting.
 - **Data engineering:** ETL pipelines in Python and SQL integrating SAP, CRM and other corporate sources, organized in a **Medallion architecture (Bronze → Silver → Gold)** on Parquet with built-in data quality checks.
+- **MLOps on AWS:** end-to-end ML pipelines with PySpark/Glue, SageMaker Pipelines and Model Registry, Docker/Kubernetes serving, Terraform infrastructure and CI/CD with automated tests.
 - **AI & automation:** data cleaning, deduplication and normalization pipelines for Salesforce CRM at the University of Navarra; hands-on work with Azure OpenAI and AI agents for business use cases.
 - **Industrial engineering mindset:** process optimization, Lean and continuous improvement applied to data workflows.
 
@@ -40,6 +41,7 @@ I work where business questions meet data engineering: I find the problem, build
 | **Business Intelligence** | Power BI, DAX, Power Query, Google Data Studio, data modeling, KPI design |
 | **Data Engineering** | ETL/ELT, Medallion architecture, Parquet, DuckDB, data validation, Power Automate |
 | **Machine Learning & AI** | scikit-learn (classification, regression, Random Forest, gradient boosting, probability calibration), time series forecasting, NLP, Azure OpenAI |
+| **MLOps & Cloud (AWS)** | SageMaker (Pipelines, Model Registry, endpoints), Glue, S3, ECR, CloudWatch, PySpark, FastAPI, Docker, Kubernetes, Terraform, GitHub Actions, Bitbucket Pipelines |
 | **Cloud & Enterprise Tools** | SAP, Salesforce CRM, Microsoft Azure, Microsoft Fabric, SharePoint, Git & GitHub |
 
 ## Professional Impact
@@ -54,6 +56,17 @@ I work where business questions meet data engineering: I find the problem, build
 | **~20% fewer** SAP billing process errors | Abbott Laboratories · Supply Chain (project with IBM) |
 
 ## Featured Projects
+
+### ⭐ End-to-End MLOps on AWS · Credit Risk (Kaggle)
+
+<a href="https://github.com/Raul9915/mlops-riesgo-crediticio-aws"><img src="https://github.com/Raul9915/mlops-riesgo-crediticio-aws/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+
+Production-style ML pipeline on the real **Give Me Some Credit** dataset (150K borrowers, messy raw data) that predicts serious delinquency (90+ days) within 2 years: a **PySpark Medallion ETL** runnable on AWS Glue, orchestrated with **SageMaker Pipelines**, served as a **Docker** API on SageMaker endpoints or **Kubernetes/EKS**, with infrastructure in **Terraform** and drift monitoring.
+`PySpark` `AWS Glue` `SageMaker Pipelines` `Model Registry` `FastAPI` `Docker` `Kubernetes` `Terraform` `CloudWatch` `GitHub Actions` `Bitbucket Pipelines` · **[View repository →](https://github.com/Raul9915/mlops-riesgo-crediticio-aws)**
+
+- 10 data-quality fixes (system codes 96/98, utilization up to 50,708, 20% missing income, `DebtRatio` stored as an amount) plus a Silver-layer data contract that stops the job on bad data
+- Gradient boosting ROC-AUC **0.865** vs 0.852 logistic baseline (Kaggle winner ≈ 0.869); the top 10% riskiest customers capture **54%** of future defaulters
+- Quality gate before the Model Registry, a training–serving parity test on 5,000 real rows (Spark vs API) and PSI drift alerts to CloudWatch
 
 ### ⭐ Accounts Receivable Analytics & ETL Pipeline
 
@@ -85,6 +98,7 @@ Credit-risk analytics on the public Home Credit dataset (307K applicants, 58M ra
 |---|---|---|---|
 | **[Accounts Receivable Analytics & ETL Pipeline](https://github.com/Raul9915/accounts-receivable-analytics-pipeline)** | How do we turn raw SAP receivables files into a trusted, historical portfolio view? | Python, DuckDB, Parquet, SQL Server, Power BI | ✅ Published |
 | **[Credit Risk & Delinquency Analytics](https://github.com/Raul9915/credit-risk-delinquency-analytics)** | Which customers are likely to roll into deeper delinquency, and where should the approval cut-off be? | Python, DuckDB, SQL, scikit-learn, Data Studio | ✅ Published |
+| **[End-to-End MLOps on AWS · Credit Risk](https://github.com/Raul9915/mlops-riesgo-crediticio-aws)** | How do we take a risk model from raw data to a monitored production API, reproducibly? | PySpark, SageMaker, Docker, Kubernetes, Terraform | ✅ Published |
 | **Sales & Business Intelligence Dashboard** | Where are revenue and margin being won or lost? | Power BI, DAX, Power Query | Planned |
 | **Customer Segmentation with Machine Learning** | Which customer groups deserve different commercial strategies? | Python, K-Means, PCA | Planned |
 | **Time Series Forecasting** | How much will we sell next quarter, and how confident are we? | Python, SARIMA, ML baselines | Planned |
@@ -116,4 +130,4 @@ R. Mendoza Sotomayor (first author), J. A. Sabogal-Arias, J. C. Quiroz-Flores ·
 
 ## Let's Connect
 
-Hiring for **Data Analyst**, **BI Analyst** or **AI-enabled analytics** roles? I'd be glad to talk — reach me on [LinkedIn](https://www.linkedin.com/in/raul-mendoza-sotomayor) or at [raulmen_sot99@hotmail.com](mailto:raulmen_sot99@hotmail.com).
+Hiring for **Data Analyst**, **BI Analyst**, **Machine Learning Engineer** or **AI-enabled analytics** roles? I'd be glad to talk — reach me on [LinkedIn](https://www.linkedin.com/in/raul-mendoza-sotomayor) or at [raulmen_sot99@hotmail.com](mailto:raulmen_sot99@hotmail.com).
